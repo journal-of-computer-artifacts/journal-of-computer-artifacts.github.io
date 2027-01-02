@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T19:32:49Z",
+  "updated_at": "2027-01-02T19:38:48Z",
   "papers": [
     {
       "id": "jca-2026-frozenecho",
@@ -52,7 +52,7 @@
       "entry_cmd": "bash run_all.sh",
       "submission_issue": 37,
       "indexed_at": "2027-01-01T05:13:32Z",
-      "updated_at": "2027-01-02T19:32:49Z",
+      "updated_at": "2027-01-02T19:38:48Z",
       "stars": 0,
       "forks": 0,
       "stars_30d_delta": 0,
@@ -61,14 +61,28 @@
       "ae_status": "passed",
       "status": "active",
       "review_report": "data/reviews/jca-2027-jam-icp.json",
-      "review_round": 4,
+      "review_round": 5,
       "ae_run_url": "https://github.com/creativitysurvey/jam-icp/actions/runs/53344262970",
       "ae_runner_type": "github-hosted",
       "ae_reproducer_type": "author",
       "ae_env_type": "python_venv",
       "ae_hardware": "cpu",
       "ae_verified_at": "2027-01-02T19:32:49Z",
-      "ae_report": "data/ae/jca-2027-jam-icp.json"
+      "ae_report": "data/ae/jca-2027-jam-icp.json",
+      "review_status": "revise",
+      "review_commit_sha": "ff93d8b71d3c12be34c65cf356d480a74932baf6",
+      "review_models": [
+        "claude-opus-5-6",
+        "gpt-6.3-astra"
+      ],
+      "review_vendors": [
+        "anthropic",
+        "openai"
+      ],
+      "review_score": 6.95,
+      "review_mode": "byok-reusable",
+      "review_verified_at": "2027-01-02T19:38:48Z",
+      "review_run_url": "https://github.com/creativitysurvey/jam-icp/actions/runs/53347146702"
     }
   ]
 }
