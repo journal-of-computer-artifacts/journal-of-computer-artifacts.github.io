@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T11:38:11Z",
+  "updated_at": "2027-01-02T19:09:54Z",
   "papers": [
     {
       "id": "jca-2026-frozenecho",
@@ -38,51 +38,30 @@
         "Wei Li"
       ],
       "subfield": "AI & Machine Learning",
-      "abstract": "Conformal distribution-to-distribution regression builds density sets, yet linear Fourier ellipsoids violate positivity and normalization on [0,1] and collapse under shift. We introduce Jointly Adaptive Manifold Inductive Conformal Prediction (JAM-ICP), a single-fit framework encoding outputs into a Sobolev-regularized exponential-family chart and decoding ellipsoids into 𝒫₊,Q([0,1]) (positive, Q-node midpoint-quadrature normalized; continuous-integral error unquantified); guarantees govern encoded projections, not raw densities. With frozen predictors (zero test-time refits), JAM-ICP multiplicatively combines group-stratified Gaussian k-NN localization, bounded unlabeled covariate-shift ratios, causal recency decay, and online Adaptive Conformal Inference (ACI). Across six locked test-split experiments (two synthetic, two reconstructed substitutes: Zillow house prices, UN WPP 2024 mortality; four predictors; three coupling regimes), 𝒫₊,Q (Q=128) validity rises from 0% to 100%, with wider exchangeable L₁ envelopes (1.35×–5.4×; 1.87×–5.08× for JAM-ICP) and higher latency (≈ 28.5 ms/query in Experiment 1's audit harness; 36.8–38.9 ms/query in Experiment 4)—descriptive, not causal (R=4 confounds 8-mode 2πk vs. 4-mode πk bases). JAM-ICP does not uniformly dominate simpler global manifold variants: under joint shift and changepoints (target 0.90), linear baselines drop to 0.314–0.335, while JAM-ICP reaches 0.800–0.806 (below target via ≈ 100-step ACI telescoping; 28.7%–30.7% vacuous), matching global shift–drift+ACI (0.800–0.802; 24.3%–26.3% vacuous) yet narrowing non-vacuous envelopes 9.5%–12.0%. Under exchangeability, global manifold calibration matches Beta–Binomial theory (KS=0.045–0.107) and is sharper at d₀=20; weighted-L₂ embeddings match 2-Wasserstein and RBF MMD accuracy far faster.",
+      "abstract": "Unmodified linear Fourier conformal ellipsoids integrate to 1 on [0,1], yet fail positivity (82.1%–100%), lose normalization only after post-hoc clipping, leak outside [0,1] solely without 1[0,1] masking, and collapse under shift. We introduce Jointly Adaptive Manifold Inductive Conformal Prediction (JAM-ICP), a zero-refit single-fit framework encoding via a Sobolev-regularized exponential-family chart, decoding into 𝒫₊,Q([0,1]) (Q-node quadrature-normalized; continuous-integral error unquantified; encoded-projection, not raw-density, guarantees), and combining multiplicative group-stratified Gaussian k-NN, bounded unlabeled shift, and recency weights with online Adaptive Conformal Inference (ACI). Across six locked test-split experiments (synthetic; reconstructed Zillow, UN WPP 2024 mortality; four predictors; three couplings), Q=128 𝒫₊,Q validity reaches 100% vs. 0%, though Experiment 3 optimal-transport hits the 10⁻¹² floor, breaking roundtrip bijectivity. Exchangeable L₁ envelopes widen 1.35×–5.4×, with paired manifold-minus-linear latency gaps ≈28.6 ms/query (Experiment 1; absolute 38.5–40.8 ms) and 36.8–38.9 ms/query (Experiment 4: 37.5–38.9/36.8–38.5 ms global/JAM-ICP; absolute 37.7–39.1/39.0–73.9 ms vs. 0.19–0.27/0.83–35.54 ms linear)—descriptive in Experiments 1, 2, 4, and 6 (R=4 8-/4-mode confound; Experiment 3 8-mode matched). JAM-ICP does not uniformly dominate global variants: under shift–changepoints (target 0.90), linear coverage drops to 0.314–0.335 vs. JAM-ICP's 0.800–0.806 full-stream (below target; post-changepoint 0.696/0.804; 28.7%–30.7% vacuous), matching global shift–drift+ACI (0.800–0.802; 24.3%–26.3% vacuous); its 9.5%–12.0% width reduction is unmatched across unequal non-vacuous subsets (+22 vacuous/dataset). Global manifold calibration matches exchangeable Beta–Binomial theory (KS=0.045–0.107) and is sharper at d₀=20, while localized global KS masks fixed-probe Beta divergence; weighted-L₂ matches W₂/MMD accuracy faster.",
       "license": "MIT",
       "repo": "creativitysurvey/jam-icp",
       "repo_url": "https://github.com/creativitysurvey/jam-icp",
-      "commit_sha": "0cf073c0b50ea18c35f69d204b502ad8a27aa067",
-      "ref": "0cf073c0b50ea18c35f69d204b502ad8a27aa067",
+      "commit_sha": "ff93d8b71d3c12be34c65cf356d480a74932baf6",
+      "ref": "ff93d8b71d3c12be34c65cf356d480a74932baf6",
       "paper_pdf": "paper/paper.pdf",
       "code_dir": "src",
       "env_file": "requirements.txt",
       "logs_dir": "results/logs",
       "checksums": "results/SHA256SUMS.txt",
       "entry_cmd": "bash run_all.sh",
-      "submission_issue": 33,
+      "submission_issue": 37,
       "indexed_at": "2027-01-01T05:13:32Z",
-      "updated_at": "2027-01-02T11:38:11Z",
+      "updated_at": "2027-01-02T19:09:54Z",
       "stars": 0,
       "forks": 0,
       "stars_30d_delta": 0,
-      "pushed_at": "2027-01-02T11:07:16Z",
-      "tier": "B",
-      "ae_status": "passed",
+      "pushed_at": "2027-01-02T19:09:14Z",
+      "tier": "C",
+      "ae_status": "pending",
       "status": "active",
       "review_report": "data/reviews/jca-2027-jam-icp.json",
-      "review_round": 4,
-      "ae_run_url": "https://github.com/creativitysurvey/jam-icp/actions/runs/53288735718",
-      "ae_runner_type": "github-hosted",
-      "ae_reproducer_type": "author",
-      "ae_env_type": "python_venv",
-      "ae_hardware": "cpu",
-      "ae_verified_at": "2027-01-02T11:29:56Z",
-      "ae_report": "data/ae/jca-2027-jam-icp.json",
-      "review_status": "revise",
-      "review_commit_sha": "0cf073c0b50ea18c35f69d204b502ad8a27aa067",
-      "review_models": [
-        "claude-opus-5-6",
-        "gpt-6.3-astra"
-      ],
-      "review_vendors": [
-        "anthropic",
-        "openai"
-      ],
-      "review_score": 6.4,
-      "review_mode": "byok-reusable",
-      "review_verified_at": "2027-01-02T11:38:11Z",
-      "review_run_url": "https://github.com/creativitysurvey/jam-icp/actions/runs/53291196212"
+      "review_round": 4
     }
   ]
 }
