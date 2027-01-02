@@ -2,9 +2,9 @@
   "schema_version": 1,
   "paper_id": "jca-2027-jam-icp",
   "repo": "creativitysurvey/jam-icp",
-  "updated_at": "2027-01-02T11:38:11Z",
-  "latest_round": 4,
-  "latest_commit_sha": "0cf073c0b50ea18c35f69d204b502ad8a27aa067",
+  "updated_at": "2027-01-02T19:38:48Z",
+  "latest_round": 5,
+  "latest_commit_sha": "ff93d8b71d3c12be34c65cf356d480a74932baf6",
   "latest_decision": "revise",
   "accepted_commit_sha": "",
   "accepted_round": 0,
@@ -1647,6 +1647,635 @@
       "verification_mode": "byok-reusable",
       "verified_run_url": "https://github.com/creativitysurvey/jam-icp/actions/runs/53291196212",
       "verified_run_id": 53291196212,
+      "runner_type": "github-hosted"
+    },
+    {
+      "schema_version": 1,
+      "paper_id": "jca-2027-jam-icp",
+      "repo": "creativitysurvey/jam-icp",
+      "commit_sha": "ff93d8b71d3c12be34c65cf356d480a74932baf6",
+      "round": 5,
+      "previous_commit_sha": "0cf073c0b50ea18c35f69d204b502ad8a27aa067",
+      "reviewed_at": "2027-01-02T19:33:34Z",
+      "execution_mode": "byok-reusable",
+      "runner_environment": "github-hosted",
+      "workflow_run_id": "53347146702",
+      "allowlist_version": "2027-01-01",
+      "committee_decision": "revise",
+      "decision_reasons": [
+        "Non-accept committee votes: GPT-6.3 Astra: revise."
+      ],
+      "average_overall_score": 6.95,
+      "vendors": [
+        "anthropic",
+        "openai"
+      ],
+      "models": [
+        "claude-opus-5-6",
+        "gpt-6.3-astra"
+      ],
+      "first_party_checksums_verified": true,
+      "tier_b_ae_matched": true,
+      "evidence_summary": {
+        "paper_pdf": "paper/paper.pdf",
+        "paper_pdf_sha256": "7e07d86f962623532c1b6a044bf7b46a7aff1ddf8d2eec10b5b0f7bf6d489edd",
+        "paper_pages": 33,
+        "paper_sources_count": 3,
+        "code_files_total": 336,
+        "code_files_included": 66,
+        "files_requested_by_reviewers": [
+          "src/stage10_full_code/experiment_001/sequential_v1/interface.py",
+          "src/stage10_full_code/experiment_002/sequential_v1/interface.py",
+          "src/stage10_full_code/experiment_004/sequential_v1/interface.py",
+          "src/stage10_full_code/experiment_003/sequential_v1/interface.py",
+          "src/stage10_full_code/experiment_005/sequential_v1/interface.py",
+          "src/stage10_full_code/experiment_006/sequential_v1/interface.py",
+          "src/stage4_5_components/gap_method_composer.py",
+          "src/stage4_5_components/feature_01_C001.py",
+          "src/stage4_5_components/feature_02_C002.py",
+          "src/stage4_5_components/feature_03_C003.py",
+          "src/stage5_experiment_runtime.py",
+          "results/logs/full_rerun_report.json",
+          "results/logs/evaluation_reference.json",
+          "results/logs/condition_084.json",
+          "src/stage6_iv_code/iv_001/sequential_v4/option_007.py",
+          "results/logs/condition_083.json",
+          "src/stage6_iv_code/iv_005/sequential_v4/option_004.py",
+          "results/logs/condition_077.json",
+          "src/stage6_iv_code/iv_004/sequential_v4/option_004.py",
+          "results/logs/condition_068.json",
+          "src/stage7_dv_code/dv_005/sequential_v1/option_001.py",
+          "results/logs/condition_067.json",
+          "src/stage7_dv_code/dv_010/sequential_v1/option_001.py",
+          "results/logs/condition_061.json",
+          "src/stage7_dv_code/dv_003/sequential_v1/option_001.py",
+          "results/logs/condition_001.json",
+          "src/stage8_constant_code/constant_004/sequential_v1/option_001.py",
+          "results/logs/condition_016.json",
+          "src/stage8_constant_code/constant_006/sequential_v1/option_001.py",
+          "results/logs/condition_107.json",
+          "src/stage5_generated_v3/stage5_experiment_interfaces/integrated/experiment_001.py",
+          "results/logs/condition_108.json",
+          "src/stage5_generated_v3/stage5_experiment_interfaces/integrated/experiment_004.py",
+          "results/logs/condition_125.json",
+          "results/logs/condition_126.json",
+          "results/logs/condition_046.json",
+          "results/logs/condition_127.json",
+          "results/logs/condition_109.json",
+          "results/logs/condition_128.json",
+          "results/logs/condition_168.json",
+          "results/logs/condition_141.json",
+          "results/logs/condition_001_stdout.txt",
+          "results/logs/condition_143.json",
+          "results/logs/condition_046_stdout.txt",
+          "results/logs/condition_175.json"
+        ],
+        "experiment_log_files_total": 352,
+        "has_revision_diff": true
+      },
+      "reviews": [
+        {
+          "vendor": "anthropic",
+          "vendor_display_name": "Anthropic",
+          "top5_rank": 2,
+          "model_id": "claude-opus-5-6",
+          "model_display_name": "Claude Opus 5.6",
+          "route": "kie",
+          "response_model": "claude-opus-5-6",
+          "latency_seconds": 79.63,
+          "raw_decision": "accept",
+          "effective_decision": "accept",
+          "policy_overrides": [],
+          "confidence": 4,
+          "scores": {
+            "originality_significance": 7.0,
+            "technical_rigor": 6.8,
+            "code_artifact_quality": 8.2,
+            "paper_code_data_consistency": 7.5,
+            "experimental_completeness": 7.2,
+            "overall": 7.1
+          },
+          "summary": "The revision resolves the main prior concerns: it clearly scopes linear Fourier failure modes and the Q=128 normalization claim, repairs the covariate-shift theorem assumptions, documents non-convergence and density-floor failures, reconciles overlapping experiment configurations, and adds a 175-condition rerun report. The work remains a solid but 1D, projection-level contribution whose continuous-normalization error and matched-query changepoint efficiency are acknowledged but not empirically quantified. Overall, the paper is technically honest and sufficiently supported for publication, with minor remaining audits and documentation improvements.",
+          "strengths": [
+            "Adds results/logs/full_rerun_report.json covering all 175 conditions with per-measurement published/reproduced values and zero deterministic-metric discrepancies; README now identifies how to repeat the full rerun.",
+            "Corrects the normalization narrative: unmodified linear Fourier ellipsoids are now described as integrating to 1, with positivity violations, post-clipping mass loss, and unmasked outside-support leakage reported separately.",
+            "Strengthens the weighted-conformal theory by adding the independent source/target sampling condition to Assumption A3 and explicitly separating idealized exact-ratio and fixed-weight guarantees from the deployed estimated and localized heuristic.",
+            "Explicitly documents encoder non-convergence, density-floor clamping and roundtrip failure for Experiment 3 OTR, the Q=128 grid-relative nature of validity, and the unequal non-vacuous subsets underlying the changepoint width reduction.",
+            "Provides cross-experiment reconciliation for the 8-mode versus 4-mode basis difference and for Experiment 2 versus Experiment 5 shift-ratio estimation, with exact coverage, vacuity, ESS, and count differences.",
+            "The AE check and independent cross-checks of tables against results/logs and evaluation_reference.json show consistent deterministic values, with no evidence of hardcoded scientific outputs."
+          ],
+          "weaknesses": [
+            "Continuous-integral normalization remains unquantified: no Q=256 or Q=512 refinement audit is provided, so the validity claim remains strictly a Q=128 algebraic identity.",
+            "The 9.5%–12.0% changepoint width advantage is still computed on unequal non-vacuous subsets; the paper now qualifies it correctly, but no matched-query intersection width or conditional coverage is reported.",
+            "The hosted AE comparison still covers only 6 of 175 conditions and lacks the previously suggested matched JAM-ICP, Global SD+ACI, no-ACI, and global-manifold cases; the 175-condition report is a separate self-attested rerun rather than an enforced presubmit suite.",
+            "Mortality mirror provenance is now explicitly described as unrecorded/unverified, but the current tag, digest history, and licensing/acquisition record remain absent.",
+            "The DV08 legacy naming remains in code/reference JSON, and no same-mask linear comparator without clipping is included despite the revised narrative.",
+            "The paper remains limited to 1D densities on [0,1], projection-level guarantees, and external predictors whose Newton convergence is unlogged."
+          ],
+          "paper_code_data_audit": {
+            "claims_match_logs": true,
+            "code_implements_paper": true,
+            "suspicious_or_hardcoded_results": false,
+            "notes": "Spot checks of Tables 1-6 against condition logs and evaluation_reference.json match, including Experiment 1 Option 025, Experiment 2 changepoint JAM-ICP, Experiment 3 WR prior-prefix and pretrained cells, Experiment 4 d0=100 cells, Experiment 5 R=2 cells, and Experiment 6 Mortality cells. SHA-256 verification passes for all 352 logged files, and the AE comparison passes on 44 scalars. full_rerun_report.json reports 175/175 rerun conditions with zero failures and 0.0 deterministic-metric difference, while latency differs only as expected. The only reproducibility caveat is that the full rerun report is self-attested and does not record a commit SHA or machine/package fingerprint inside the report."
+          },
+          "required_revisions": [
+            {
+              "id": "R1",
+              "category": "data_experiments",
+              "severity": "minor",
+              "location": "paper Section 5.1 validity audit; Proposition 4.1; src/stage4_5_components/feature_01_C001.py",
+              "issue": "No independent Q=128 to Q=256/Q=512 refinement audit quantifies whether the decoded continuous density differs from the Q-grid-normalized family.",
+              "suggestion": "Evaluate representative fixed centers and sampled members from synthetic and real-substitute datasets on independently refined grids without recomputing the original normalizer, reporting max and percentile mass error and runtime."
+            },
+            {
+              "id": "R2",
+              "category": "data_experiments",
+              "severity": "minor",
+              "location": "paper Section 5.3 and Table 2; src/stage7_dv_code/dv_003/sequential_v1/option_001.py",
+              "issue": "The changepoint width reduction still compares mismatched non-vacuous subsets, although the manuscript now qualifies it.",
+              "suggestion": "Report the matched-query width comparison restricted to the intersection of finite non-empty predictions, together with intersection size and conditional coverage."
+            },
+            {
+              "id": "R3",
+              "category": "reproducibility",
+              "severity": "minor",
+              "location": "results/logs/full_rerun_report.json; README.md; jca-manifest.yaml compare block",
+              "issue": "The full rerun report lacks explicit commit SHA, machine, package-version metadata, and the compact AE suite still excludes the previously requested Experiment 2 JAM-ICP/global-shift-drift/no-ACI cases and a global manifold cell.",
+              "suggestion": "Add commit and environment metadata to the report and expand or document a small representative presubmit subset containing matched JAM-ICP, Global SD+ACI, no-ACI, and global manifold conditions."
+            },
+            {
+              "id": "R4",
+              "category": "data_experiments",
+              "severity": "minor",
+              "location": "README.md; external_resources.json; fetch_external.sh; paper Section 5.1 mortality provenance",
+              "issue": "Mortality mirror tag and licensing history remains unrecorded, with only an explicit unverified caveat added in the paper.",
+              "suggestion": "Record the current tag and digest, state whether earlier releases are unavailable or byte-identical, and document the original UN source acquisition and redistribution terms where possible."
+            },
+            {
+              "id": "R5",
+              "category": "paper",
+              "severity": "minor",
+              "location": "src/stage5_generated_v3/dependent_variable_interfaces/dv_008.py; results/logs/evaluation_reference.json; paper Section 5.1",
+              "issue": "The legacy DV08 name still says 'Miscoverage Regret', and the linear comparison still lacks a same-mask unclipped comparator for outside-support leakage.",
+              "suggestion": "Update DV08 documentation or provide a formal alias clarifying that the metric is the absolute mean gap, and optionally add the same-indicator linear comparator to make the outside-support comparison directly matched."
+            }
+          ],
+          "prior_revision_audit": [
+            {
+              "id": "REV-01",
+              "status": "resolved",
+              "evidence": "Section 5.1 now names the six AE conditions and 44 scalars, explicitly says the other 169 are covered by SHA-256 checksums plus run_condition.py, and points to the full rerun report."
+            },
+            {
+              "id": "REV-02",
+              "status": "resolved",
+              "evidence": "The abstract now reports paired manifold-minus-linear latency gaps and gives the arm-specific absolute ranges, including 37.5–38.9/36.8–38.5 ms for global/JAM-ICP."
+            },
+            {
+              "id": "REV-03",
+              "status": "resolved",
+              "evidence": "The affected experiment figures were regenerated with the absolute mean miscoverage gap axis label, and Section 5.1 explicitly maps the legacy regret key to the mean gap."
+            },
+            {
+              "id": "REV-04",
+              "status": "partially_resolved",
+              "evidence": "The paper now states that mortality mirror tag history and byte identity are unrecorded/unverified, but README/external_resource records do not explain the data-v1.0.4 to data-v1.0.5 transition or give a digest history."
+            },
+            {
+              "id": "REV-05",
+              "status": "unresolved",
+              "evidence": "No Q=256 or Q=512 refinement audit appears in the manuscript, logs, or code; the paper continues to state that continuous-integral error is unquantified."
+            },
+            {
+              "id": "REV-06",
+              "status": "resolved",
+              "evidence": "Section 5.3 now gives separate covariate-shift (0.858–0.872 vs. 0.834–0.855) and changepoint (0.742–0.761 vs. 0.701–0.748) ranges; Section 5.5 reports 2.16–2.93 pp and 2.16, 2.45, 2.56 pp."
+            },
+            {
+              "id": "REV-07",
+              "status": "resolved",
+              "evidence": "Section 5.4 labels the n=12 Wilcoxon statistic strictly descriptive and states the five-shared-seed exact floor p >= 2/32 = 0.0625."
+            },
+            {
+              "id": "REV-08",
+              "status": "resolved",
+              "evidence": "A separate 175-condition full rerun report with per-condition comparisons and zero deterministic discrepancies was added, and README says bash run_all.sh repeats the full run; the small AE suite limitation is disclosed."
+            },
+            {
+              "id": "REV-09",
+              "status": "resolved",
+              "evidence": "Assumption A3 now requires independent source-law calibration draws and an independent target-law test draw conditional on the frozen predictor; Theorem 4.3(ii-a) includes this explicitly, and the scope remark separates it from the deployed heuristic."
+            },
+            {
+              "id": "REV-10",
+              "status": "partially_resolved",
+              "evidence": "The abstract, introduction, and conclusion now correctly say unmodified linear expansions integrate to 1 and fail positivity, clipping mass, or unmasked support; Section 5.1 reports separate failure components. A same-mask unclipped linear comparator and explicit center-versus-member breakdown were not added."
+            },
+            {
+              "id": "REV-11",
+              "status": "resolved",
+              "evidence": "Section 5.1 reconciles the 8-mode versus 4-mode Experiment 3 basis difference and the Experiment 5 decoupled shift-ratio source; Section 5.6 quantifies the resulting 1-covered/7-vacuous shift."
+            },
+            {
+              "id": "REV-12",
+              "status": "unresolved",
+              "evidence": "No refined-grid mass-error or runtime audit was added; the manuscript continues to acknowledge unquantified continuous quadrature error."
+            },
+            {
+              "id": "REV-13",
+              "status": "resolved",
+              "evidence": "The paper now explicitly treats the cell-level Wilcoxon result as descriptive because cells reuse the same five seeds, streams, and partitions, and reports the within-cell exact 5-seed floor."
+            },
+            {
+              "id": "REV-14",
+              "status": "partially_resolved",
+              "evidence": "Figures 3b and 4b and the paper text now use the absolute mean miscoverage gap terminology, but the DV08 source documentation and exported reference key still retain the legacy regret name."
+            },
+            {
+              "id": "REV-15",
+              "status": "partially_resolved",
+              "evidence": "Section 5.1 explicitly states that mortality mirror tag history, byte identity, and licensing are unrecorded/unverified; current tag, hash history, and original UN acquisition terms remain undocumented."
+            },
+            {
+              "id": "REV-16",
+              "status": "partially_resolved",
+              "evidence": "The abstract and Section 5.3 now state that the 9.5%–12.0% changepoint width reduction compares unequal non-vacuous subsets and precludes an unconditional efficiency claim, but no matched-intersection width is reported."
+            }
+          ],
+          "questions_answered": []
+        },
+        {
+          "vendor": "openai",
+          "vendor_display_name": "OpenAI",
+          "top5_rank": 1,
+          "model_id": "gpt-6.3-astra",
+          "model_display_name": "GPT-6.3 Astra",
+          "route": "kie",
+          "response_model": "gpt-6.3-astra",
+          "latency_seconds": 155.86,
+          "raw_decision": "revise",
+          "effective_decision": "revise",
+          "policy_overrides": [
+            "Overall score 6.8 < minimum 7.0.",
+            "Experimental completeness (6.4) < 7.0."
+          ],
+          "confidence": 4,
+          "scores": {
+            "originality_significance": 7.0,
+            "technical_rigor": 6.5,
+            "code_artifact_quality": 7.1,
+            "paper_code_data_consistency": 7.3,
+            "experimental_completeness": 6.4,
+            "overall": 6.8
+          },
+          "summary": "JAM-ICP is a technically interesting integration of exponential-family density representations, single-fit conformal calibration, localization, shift weighting, and online adaptation. Round 5 substantially improves the theoretical assumptions, numerical transparency, interpretation of baseline failures, and reproducibility evidence, including a first-party rerun report covering all 175 conditions. The inspected numerical results agree with the manuscript to reporting precision, and the supplied independent AE report passes its declared comparisons. However, a remaining conditional-coverage theorem issue, incomplete numerical and matched-query audits, and the distinction between first-party full recomputation and independent sampled verification prevent Tier A acceptance.",
+          "strengths": [
+            "The revised Assumption A3 and Theorem 4.3(ii-a) explicitly require independent source calibration draws and an independent target draw conditional on training, addressing the previous weighted-exchangeability counterexample. The accompanying remark clearly distinguishes the deployed heuristic from the idealized guarantees.",
+            "The revised manuscript correctly distinguishes discrete quadrature normalization from continuous density normalization, encoded-projection coverage from raw-density coverage, and positivity failures from normalization errors introduced by clipping.",
+            "The experimental evaluation is substantial: 175 conditions spanning six experiments, four predictors, three coupling regimes, multiple non-exchangeability regimes, calibration-size scaling, and sensitivity analyses.",
+            "The authors now report unfavorable results prominently, including changepoint undercoverage, substantial vacuous-set rates, localized calibration divergence, Newton nonconvergence, and all three OTR chart-roundtrip failures.",
+            "The new results/logs/full_rerun_report.json provides meaningful first-party reproducibility evidence: 175 conditions rerun, no reported execution failures, and zero reported differences for deterministic primary metrics. The supplied checksum verification covers 352 entries with no mismatches or missing files.",
+            "The supplied same-commit Tier B report passes within the 30-minute budget, taking 1354.51 seconds. Visible independently recomputed values match the references exactly or to floating-point precision.",
+            "The revised treatment of cell-level Wilcoxon statistics as descriptive, together with the explicit five-seed significance floor and direction counts, is substantially more statistically responsible.",
+            "The manuscript now provides plausible, quantitatively specific explanations for the previously inconsistent overlapping cells in Experiments 2, 3, and 5."
+          ],
+          "weaknesses": [
+            "Theorem 4.2(ii) assumes conditional independence of scores but conditions its claimed Beta law on the entire calibration dataset. Independence of the score sequence alone does not imply that the test score is independent of the full calibration dataset.",
+            "The requested independent-grid quadrature audit remains entirely unperformed. Rechecking the normalization grid verifies an algebraic identity, and the observed extreme OTR outputs make an actual refinement study particularly relevant.",
+            "The changepoint width comparison remains unmatched. The revised qualification is accurate, but the reported finite means still do not establish improved sharpness on common queries.",
+            "The new full rerun is explicitly first-party and performed on the original study machine. Independent AE still compares only six conditions, five of which are linear baselines, and does not directly verify the central matched adaptive-versus-global comparisons.",
+            "The headline structural-validity comparison still lacks a support-masked, otherwise unchanged linear comparator. The original unmasked continuation is no longer mischaracterized as a normalization failure, but the joint 0% statistic remains sensitive to the support convention.",
+            "The mortality archive's release history, acquisition provenance, and redistribution terms remain unverified. Acknowledging this uncertainty is an improvement, not a resolution.",
+            "Experiment 5's claim of statistical matching and Pareto dominance exceeds what the reported descriptive comparisons establish.",
+            "Some experiment specifications and metric descriptions remain inconsistent with executed settings or manuscript terminology, weakening the artifact's otherwise extensive audit infrastructure."
+          ],
+          "paper_code_data_audit": {
+            "claims_match_logs": true,
+            "code_implements_paper": true,
+            "suspicious_or_hardcoded_results": false,
+            "notes": "The boolean assessments concern the principal numerical claims and implementation paths supported by the supplied evidence, not exhaustive certification of every condition. Direct numerical checks include Table 1 versus results/logs/condition_001.json (coverage 0.8194 versus 0.8194059405940595) and condition_016.json (0.8483 versus 0.8482758620689654); Table 2 versus condition_083.json (0.8004 versus 0.8003722725213699) and condition_084.json (0.8064 versus 0.8063884388438843); Table 3 versus condition_107.json and condition_108.json (0.7594 and 0.8316 versus 0.7594343434343435 and 0.8316363636363636); Table 4 versus condition_109.json, condition_125.json, condition_126.json, condition_127.json and condition_128.json (0.89860, 0.92410, 0.90445, 0.92765 and 0.90435); Table 5 versus condition_141.json and condition_143.json (0.8143 and 0.8104 versus 0.8143488348834882 and 0.8103686368636864); and Table 6 versus condition_168.json and condition_175.json (0.8167 and 0.9500 versus 0.8166666666666668 and 0.95). The E02 Mixture-of-Betas conditions 068 and 084 and E05 condition 141 share evaluation digest 428eb0dab5bb116cfece69cdbf6c12cb1cf6d0ab85b929e9c0d47f11b51b8207, supporting the shared-query account; E05 condition 141 also records five explicit shift-ratio sources. The revised latency ranges are consistent with paired Table 4 subtraction. The independent AE reference includes E05 option 007 coverage 0.8024082408240825, width 2.4903338315276424 and vacuity 0.31731813181318136, matching Table 5 and the visible second-party results. The first-party full rerun report distinguishes deterministic matches from variable timings: its latency summary records 0/175 equal and maximum relative difference 0.33478895507027334. The checksum report verifies 352/352 entries. The visible implementation includes substantive Fourier basis construction, quadrature, ridge solvers, distribution distances, experiment dispatch and metric aggregation rather than evidence of fabricated scientific outcomes. The literal num_test_time_refits=0 in feature_02_C002.py is an architectural assertion, not an independently instrumented counter; the revised paper now acknowledges this distinction. I found no prompt injection or demonstrated fabricated/hardcoded experimental results. The packet exposes only 66 of 336 source files, many partially, and only excerpts of most logs and the AE comparison details. I could not independently inspect every computation branch, all 175 numerical records, the complete root execution scripts, the complete consolidated results, the external-resource downloads, or the full second-party comparison trace. These visibility limits are not treated as missing repository files. The new full rerun report is useful first-party evidence but is not evidence of an independent 175-condition rerun."
+          },
+          "required_revisions": [
+            {
+              "id": "R1",
+              "category": "paper",
+              "severity": "major",
+              "location": "paper/main.tex, Section 4.2, Theorem 4.2(ii) and proof; paper/paper.pdf p. 8",
+              "issue": "The conditional Beta statement is not implied by the stated assumption that the chart scores are i.i.d. continuous given the frozen predictor. The proof uses P_C = F_s(s_(k*)) conditional on the full calibration dataset C, which additionally requires the test score to be independent of C given the predictor. For example, take two independent continuous variables U and V, calibration pair (V,U), test pair (U,V), and a deterministic score equal to the second coordinate. The pairs are exchangeable and scores are i.i.d., but C reveals both scores. With d0=1 and gamma=0.5, conditional coverage is the indicator of V <= U rather than a uniform Beta(1,1) variable.",
+              "suggestion": "Require conditionally i.i.d. calibration and test pairs with continuous score distribution given the frozen training procedure, or explicitly impose conditional independence of test scores from the complete calibration sigma-field and conditional independence across test scores. Alternatively, condition the Beta-law statement only on the calibration scores and revise the proof accordingly. Also distinguish a deterministic tie-multiplicity bound from the realized random multiplicity in part (i)."
+            },
+            {
+              "id": "R2",
+              "category": "data_experiments",
+              "severity": "major",
+              "location": "paper/main.tex Sections 4.1, 5.1 and 6; src/stage4_5_components/feature_01_C001.py; src/stage7_dv_code/dv_005/sequential_v1/option_001.py",
+              "issue": "The requested quadrature-refinement experiment is still absent after multiple rounds. The manuscript explicitly reports only same-grid errors of 2.22e-16–3.89e-15 and states that continuous-integral error remains unquantified. The same revision reports extreme OTR densities as small as 3.59e-38 and roundtrip errors as large as 19.56, making independent numerical validation important.",
+              "suggestion": "Add a bounded supplementary audit on representative fixed Q=128 decoded centers and sampled members from both synthetic datasets and at least one real substitute, including the extreme OTR cases. Retain the original A_128(a) and evaluate those same functions on Q=256, Q=512 and a finer reference grid. Archive maximum and percentile mass errors, positivity, outside-support checks, runtime, and applicable coefficient/radius summaries. Do not renormalize independently on each evaluation grid."
+            },
+            {
+              "id": "R3",
+              "category": "data_experiments",
+              "severity": "major",
+              "location": "paper/main.tex Section 5.3, Table 2 and abstract; src/stage7_dv_code/dv_003/sequential_v1/option_001.py",
+              "issue": "The 9.5%–12.0% changepoint width reduction remains calculated on different sets of finite predictions. Section 5.3 now identifies the unequal denominators, 357 versus 379 and 347 versus 369, but explicitly says that no matched ratio was logged. The practical importance of separating vacuous and informative coverage is substantial: the reported JAM-ICP counts imply finite-query pooled coverage of (401-144)/357 = 0.7199 and (404-154)/347 = 0.7205, assuming vacuous predictions always cover, rather than the approximately 0.80 headline marginal coverage.",
+              "suggestion": "Use the jointly non-vacuous comparison already described by DV03 to compute paired widths on identical finite, non-empty queries for JAM-ICP and Global SD+ACI. Report intersection sizes, paired width ratios and differences, finite-query coverage for each method, and seed-level uncertainty. Retain the unconditional coverage and vacuous rates. Update the abstract and deployment recommendations according to the matched results."
+            },
+            {
+              "id": "R4",
+              "category": "reproducibility",
+              "severity": "major",
+              "location": "jca-manifest.yaml ae.compare; results/logs/evaluation_reference.json; results/logs/full_rerun_report.json; run_evaluation.sh; README.md; paper/main.tex Sections 5.1 and 6",
+              "issue": "The new first-party rerun is valuable, but the independent verification remains limited to 6/175 conditions and 44 primary scalars. Its only JAM-ICP condition is E05 option 007. The supplied full_rerun_report.json explicitly says it ran on the machine and packages of the study before publication. Consequently, the manuscript's statement that all 175 conditions matched a fresh-copy rerun and 'passed every compared value in an independent post-publication journal rerun' needs unambiguous separation of the two scopes.",
+              "suggestion": "Provide a reproducible automated full-comparison workflow with per-condition deterministic pass/fail results and explicit source-tree or commit identification, suitable for independent execution in shards or outside the hosted time limit. Broaden the independent regression suite to include a matched E02 JAM-ICP, Global SD+ACI, no-ACI and linear comparison plus a global manifold calibration condition, using separate jobs if needed. Explicitly distinguish 352-file checksum validation, first-party 175-condition recomputation, and independent six-condition AE in both the manuscript and README."
+            },
+            {
+              "id": "R5",
+              "category": "data_experiments",
+              "severity": "minor",
+              "location": "paper/main.tex Sections 5.1–5.4; src/stage7_dv_code/dv_005/sequential_v1/option_001.py::_eval_linear_density and audit_density_on_grid",
+              "issue": "The revised explanation of unmodified linear normalization is correct, but the requested masked-linear control and complete componentwise validity breakdown remain absent from the reported comparisons. The 0% joint validity statistic still includes an outside-support failure that can be removed without changing any in-support Fourier coefficients or conformal thresholds.",
+              "suggestion": "Add a diagnostic control that applies the same support indicator to the existing linear outputs without clipping. Report separate positivity, quadrature-mass and outside-support failure rates, distinguishing centers from sampled members and masked from unmasked evaluations. Retain the upstream unmasked comparator and clearly separate any post-clipping mass diagnostics."
+            },
+            {
+              "id": "R6",
+              "category": "reproducibility",
+              "severity": "minor",
+              "location": "README.md; external_resources.json; fetch_external.sh; paper/main.tex Section 5.1",
+              "issue": "Section 5.1 now explicitly identifies the data-v1.0.3 to data-v1.0.4 to data-v1.0.5 history as unrecorded or unverified, but the supplied revision does not establish the reason for the transitions, current verified asset identity, or redistribution terms. The previous checklist identifies the expected mortality archive digest as 0e23ba8cc2daabd9aa40839b02e21917205f29ea45791c2b1a87bd42705b1458. The changed-file list contains no update to external_resources.json or fetch_external.sh.",
+              "suggestion": "Document the currently retrieved asset URL, acquisition date, verified digest, original UN source and redistribution terms. Record superseded URLs and verified digest history where available, explicitly labeling inaccessible historical versions as unverified. Include equivalent provenance and licensing information for the Zillow-derived substitute, or provide a documented reconstruction route that does not require redistributing restricted assets."
+            },
+            {
+              "id": "R7",
+              "category": "paper",
+              "severity": "minor",
+              "location": "paper/main.tex Section 5.6, Table 5 and abstract",
+              "issue": "The statements that the metrics 'match statistically' and that weighted L2 'dominates the accuracy–latency Pareto frontier' are stronger than the presented evidence. No equivalence margin or paired equivalence analysis is reported. Table 5 also contains counterexamples to strict multi-objective dominance: at R=2 and k/d0=0.25, weighted L2 and W2 both have coverage 0.8024, but W2 has smaller width (2.156 versus 2.239) and higher worst-group coverage (0.7692 versus 0.7410), albeit at greater latency and vacuity.",
+              "suggestion": "Describe the observed marginal-coverage differences as small and weighted L2 as the fastest tested implementation, rather than claiming statistical equivalence or unconditional Pareto dominance. Alternatively, define the objectives, equivalence tolerances and vacuity constraints explicitly and report an appropriately paired analysis or actual nondominated configurations."
+            },
+            {
+              "id": "R8",
+              "category": "code",
+              "severity": "minor",
+              "location": "src/stage5_generated_v3/dependent_variable_interfaces/dv_008.py; src/stage10_full_code/experiment_002/sequential_v1/interface.py::DV_UNITS; src/stage5_generated_v3/stage5_experiment_interfaces/integrated/experiment_001.py::HELD_SELECTIONS; results/logs/condition_001.json",
+              "issue": "Several artifact-level descriptions remain inconsistent with the executed or reported semantics. DV08 still calls its scalar 'cumulative absolute miscoverage regret' and the E02 runner assigns units 'cumulative_miscoverage_regret', whereas Section 5.1 and the regenerated figures correctly describe an absolute mean miscoverage gap. Separately, the integrated E01 NDR bandwidth grid is specified as (0.1, 0.15, 0.25, 0.5, 1.0, 2.0), while condition_001.json records best_bandwidth=0.2 and iv_001/sequential_v4/option_007.py includes 0.20 in DEFAULT_NDR_BANDWIDTH_GRID.",
+              "suggestion": "Update the authoritative experiment specifications and metric documentation to match the actual execution settings. Preserve legacy serialized identifiers when necessary, but provide explicit aliases and correct units. Reconcile the NDR bandwidth grid and add a validation that reported selected bandwidths belong to the declared search space."
+            },
+            {
+              "id": "R9",
+              "category": "paper",
+              "severity": "minor",
+              "location": "paper/main.tex Sections 5.3 and 5.6; Figure 6b; src/stage8_constant_code/constant_004/sequential_v1/option_001.py::STREAM_TIMELINE_DEFAULTS",
+              "issue": "The meaning of recovery latency and the denominator for Figure 6b remain insufficiently precise. Section 5.3 reports recovery in 7.4–14.2 steps under a 20-step criterion, while the constant specification calls the primary criterion strictly post-changepoint. A completed 20-observation post-change window cannot be observed after fewer than 20 post-change observations unless latency is indexed by the window start or another convention. Figure 6b is labeled post-changepoint vacuous rate, whereas the surrounding Table 5 discussion uses full-stream vacuity.",
+              "suggestion": "Define recovery latency with an explicit indexing formula, including whether the reported time is the start or end of the qualifying window, the earliest observable recovery, censoring, and whether steps count retained or original observations. State Figure 6b's denominator and provide its underlying values separately from the full-stream rates; correct the figure or terminology if the same data were used."
+            }
+          ],
+          "prior_revision_audit": [
+            {
+              "id": "REV-01",
+              "status": "resolved",
+              "evidence": "Section 5.1 now explicitly enumerates the six independently compared conditions, states that the automated check covers 44 scalars, and explains that the other 169 conditions are covered by checksums and run_condition.py. The README diff adds a full-rerun section with bash run_all.sh, and results/logs/full_rerun_report.json provides the separate 175-condition report. This satisfies the disclosure alternative of the request."
+            },
+            {
+              "id": "REV-02",
+              "status": "resolved",
+              "evidence": "The manifest, LaTeX abstract and PDF now identify the numbers as paired manifold-minus-linear latency gaps, separate global and localized arms, and give absolute latencies. Table 4 supports the revised ranges: 40.6440-3.8367=36.8073 ms for one localized pair and 39.0677-0.1951=38.8726 ms for a global pair. The overall 36.8–38.9 ms range is therefore justified."
+            },
+            {
+              "id": "REV-03",
+              "status": "resolved",
+              "evidence": "Both affected figure PDFs changed, and the extracted axes in Figures 3b and 4b now read 'Absolute mean miscoverage gap'. Section 5.1 explicitly maps the legacy DV name and cumulative_online_miscoverage_regret_mean key to the mean gap and distinguishes it from recovery latency. Residual artifact-level terminology is separately tracked under REV-14."
+            },
+            {
+              "id": "REV-04",
+              "status": "partially_resolved",
+              "evidence": "Section 5.1 now names the data-v1.0.3, data-v1.0.4 and data-v1.0.5 transitions and explicitly states that historical byte identity is unverified. The supplied README change concerns rerunning conditions, not the tag history; neither external_resources.json nor fetch_external.sh appears in the changed-file list. No current digest is given in Section 5.1, and no verified historical comparison is supplied."
+            },
+            {
+              "id": "REV-05",
+              "status": "unresolved",
+              "evidence": "Proposition 4.1 and Sections 5.1 and 6 explicitly state that Q=256 and Q=512 refinement remains unperformed. No source implementation or new quadrature audit results appear in the revision. Clearer disclosure does not constitute the requested experiment."
+            },
+            {
+              "id": "REV-06",
+              "status": "resolved",
+              "evidence": "Section 5.3 now reports separate worst-group ranges for covariate shift (0.858–0.872 versus 0.834–0.855) and changepoints (0.742–0.761 versus 0.701–0.748). Section 5.5 reports JAM-ICP Mixture-of-Betas shortfalls of 2.16, 2.45 and 2.56 percentage points, consistent with Table 4."
+            },
+            {
+              "id": "REV-07",
+              "status": "resolved",
+              "evidence": "Sections 5.1 and 5.4 now explicitly call the 12-cell Wilcoxon result descriptive, identify the shared seeds, streams and test partitions, and report the exact five-seed lower p-value bound of 0.0625. The 11/12 direction count and effect sizes are emphasized."
+            },
+            {
+              "id": "REV-08",
+              "status": "partially_resolved",
+              "evidence": "The new results/logs/full_rerun_report.json reports 175/175 conditions executed, no failures or skipped conditions, and zero relative differences for deterministic primary metrics, with per-condition published and reproduced values. This materially addresses the full-comparison request. However, its own 'how' field identifies a pre-publication run on the original machine, while jca-manifest.yaml and evaluation_reference.json still select only six conditions, five linear and one JAM-ICP. The requested matched independent adaptive/ablation checks and independently attributable full-verification evidence remain outstanding."
+            },
+            {
+              "id": "REV-09",
+              "status": "resolved",
+              "evidence": "Assumption A3 and Theorem 4.3(ii-a) now specify independent source calibration draws and an independent target draw conditional on frozen training. Theorem 4.3(ii-b) separately treats fixed, data-independent weights, and the new scope remark explicitly denies automatic transfer of either guarantee to the deployed estimated, clipped, localized and online-adaptive procedure."
+            },
+            {
+              "id": "REV-10",
+              "status": "partially_resolved",
+              "evidence": "The abstract, introduction, Sections 3, 5.1, 5.2 and 6, and conclusion now correctly state that unmodified linear expansions have unit mass, that clipping introduces mass excess, and that outside-support leakage depends on unmasked continuation. Section 5.1 gives positivity and error magnitudes separately. However, no masked-linear control or complete center-versus-member componentwise failure-rate comparison is reported, and the revision contains no change to the DV05 implementation."
+            },
+            {
+              "id": "REV-11",
+              "status": "resolved",
+              "evidence": "Sections 5.1 and 5.4 explain the E02/E03 discrepancy through four-mode cosine versus eight-mode real Fourier linear representations, explicitly quoting both sets of results. Section 5.6 explains the E02/E05 discrepancy through in-calibrator versus precomputed shift ratios, reporting shift ESS 216.828 versus 215.084, one changed coverage count and seven changed vacuity counts. The visible E02 condition_084.json and E05 condition_141.json share the same 501-unit digest, and the latter identifies explicit shift ratios. This addresses the requested disclosure alternative, although an automated equivalence test would further strengthen the attribution."
+            },
+            {
+              "id": "REV-12",
+              "status": "unresolved",
+              "evidence": "The revised text explicitly identifies same-grid normalization as an identity by construction and lists refined-grid evaluation as future work. No fixed-decoder Q=256/512 results, independent reference integration, percentile errors or runtime measurements are provided."
+            },
+            {
+              "id": "REV-13",
+              "status": "resolved",
+              "evidence": "The manuscript withdraws the unqualified confirmatory interpretation of cell-level Wilcoxon p-values. Sections 5.1, 5.2 and 5.4 explicitly acknowledge dependence from reused seeds and partitions, identify the five-seed inferential limitation, and provide descriptive effect sizes and direction counts, satisfying the permitted alternative."
+            },
+            {
+              "id": "REV-14",
+              "status": "partially_resolved",
+              "evidence": "The figures and paper terminology are corrected, and Section 5.1 documents the legacy identifier. However, src/stage5_generated_v3/dependent_variable_interfaces/dv_008.py still says 'cumulative absolute miscoverage regret', the E02 runner retains 'cumulative_miscoverage_regret' units, and evaluation_reference.json retains the legacy name without a machine-readable semantic clarification. No src files changed in this revision."
+            },
+            {
+              "id": "REV-15",
+              "status": "partially_resolved",
+              "evidence": "The revised provenance paragraph identifies UN WPP 2024 female life tables, the selected countries and years, Hamilton expansion, and the unverified tag transitions. It no longer implies verified byte identity. Acquisition details, release-transition rationale, verified digest history, and applicable redistribution terms remain unestablished in the presented revision."
+            },
+            {
+              "id": "REV-16",
+              "status": "partially_resolved",
+              "evidence": "The revised abstract and Section 5.3 explicitly identify the unequal non-vacuous subsets, give 357 versus 379 and 347 versus 369 finite queries, and withdraw the unconditional efficiency interpretation. Section 5.3 nevertheless explicitly states that there is no logged matched ratio, and the conclusion places the matched-query analysis in future work. The requested intersection-level widths and finite-query coverage have therefore not been delivered."
+            }
+          ],
+          "questions_answered": []
+        }
+      ],
+      "consolidated_revisions": [
+        {
+          "id": "REV-01",
+          "category": "data_experiments",
+          "severity": "minor",
+          "location": "paper Section 5.1 validity audit; Proposition 4.1; src/stage4_5_components/feature_01_C001.py",
+          "issue": "No independent Q=128 to Q=256/Q=512 refinement audit quantifies whether the decoded continuous density differs from the Q-grid-normalized family.",
+          "suggestion": "Evaluate representative fixed centers and sampled members from synthetic and real-substitute datasets on independently refined grids without recomputing the original normalizer, reporting max and percentile mass error and runtime.",
+          "raised_by": [
+            "Anthropic (Claude Opus 5.6)"
+          ]
+        },
+        {
+          "id": "REV-02",
+          "category": "data_experiments",
+          "severity": "minor",
+          "location": "paper Section 5.3 and Table 2; src/stage7_dv_code/dv_003/sequential_v1/option_001.py",
+          "issue": "The changepoint width reduction still compares mismatched non-vacuous subsets, although the manuscript now qualifies it.",
+          "suggestion": "Report the matched-query width comparison restricted to the intersection of finite non-empty predictions, together with intersection size and conditional coverage.",
+          "raised_by": [
+            "Anthropic (Claude Opus 5.6)"
+          ]
+        },
+        {
+          "id": "REV-03",
+          "category": "reproducibility",
+          "severity": "minor",
+          "location": "results/logs/full_rerun_report.json; README.md; jca-manifest.yaml compare block",
+          "issue": "The full rerun report lacks explicit commit SHA, machine, package-version metadata, and the compact AE suite still excludes the previously requested Experiment 2 JAM-ICP/global-shift-drift/no-ACI cases and a global manifold cell.",
+          "suggestion": "Add commit and environment metadata to the report and expand or document a small representative presubmit subset containing matched JAM-ICP, Global SD+ACI, no-ACI, and global manifold conditions.",
+          "raised_by": [
+            "Anthropic (Claude Opus 5.6)"
+          ]
+        },
+        {
+          "id": "REV-04",
+          "category": "data_experiments",
+          "severity": "minor",
+          "location": "README.md; external_resources.json; fetch_external.sh; paper Section 5.1 mortality provenance",
+          "issue": "Mortality mirror tag and licensing history remains unrecorded, with only an explicit unverified caveat added in the paper.",
+          "suggestion": "Record the current tag and digest, state whether earlier releases are unavailable or byte-identical, and document the original UN source acquisition and redistribution terms where possible.",
+          "raised_by": [
+            "Anthropic (Claude Opus 5.6)"
+          ]
+        },
+        {
+          "id": "REV-05",
+          "category": "paper",
+          "severity": "minor",
+          "location": "src/stage5_generated_v3/dependent_variable_interfaces/dv_008.py; results/logs/evaluation_reference.json; paper Section 5.1",
+          "issue": "The legacy DV08 name still says 'Miscoverage Regret', and the linear comparison still lacks a same-mask unclipped comparator for outside-support leakage.",
+          "suggestion": "Update DV08 documentation or provide a formal alias clarifying that the metric is the absolute mean gap, and optionally add the same-indicator linear comparator to make the outside-support comparison directly matched.",
+          "raised_by": [
+            "Anthropic (Claude Opus 5.6)"
+          ]
+        },
+        {
+          "id": "REV-06",
+          "category": "paper",
+          "severity": "major",
+          "location": "paper/main.tex, Section 4.2, Theorem 4.2(ii) and proof; paper/paper.pdf p. 8",
+          "issue": "The conditional Beta statement is not implied by the stated assumption that the chart scores are i.i.d. continuous given the frozen predictor. The proof uses P_C = F_s(s_(k*)) conditional on the full calibration dataset C, which additionally requires the test score to be independent of C given the predictor. For example, take two independent continuous variables U and V, calibration pair (V,U), test pair (U,V), and a deterministic score equal to the second coordinate. The pairs are exchangeable and scores are i.i.d., but C reveals both scores. With d0=1 and gamma=0.5, conditional coverage is the indicator of V <= U rather than a uniform Beta(1,1) variable.",
+          "suggestion": "Require conditionally i.i.d. calibration and test pairs with continuous score distribution given the frozen training procedure, or explicitly impose conditional independence of test scores from the complete calibration sigma-field and conditional independence across test scores. Alternatively, condition the Beta-law statement only on the calibration scores and revise the proof accordingly. Also distinguish a deterministic tie-multiplicity bound from the realized random multiplicity in part (i).",
+          "raised_by": [
+            "OpenAI (GPT-6.3 Astra)"
+          ]
+        },
+        {
+          "id": "REV-07",
+          "category": "data_experiments",
+          "severity": "major",
+          "location": "paper/main.tex Sections 4.1, 5.1 and 6; src/stage4_5_components/feature_01_C001.py; src/stage7_dv_code/dv_005/sequential_v1/option_001.py",
+          "issue": "The requested quadrature-refinement experiment is still absent after multiple rounds. The manuscript explicitly reports only same-grid errors of 2.22e-16–3.89e-15 and states that continuous-integral error remains unquantified. The same revision reports extreme OTR densities as small as 3.59e-38 and roundtrip errors as large as 19.56, making independent numerical validation important.",
+          "suggestion": "Add a bounded supplementary audit on representative fixed Q=128 decoded centers and sampled members from both synthetic datasets and at least one real substitute, including the extreme OTR cases. Retain the original A_128(a) and evaluate those same functions on Q=256, Q=512 and a finer reference grid. Archive maximum and percentile mass errors, positivity, outside-support checks, runtime, and applicable coefficient/radius summaries. Do not renormalize independently on each evaluation grid.",
+          "raised_by": [
+            "OpenAI (GPT-6.3 Astra)"
+          ]
+        },
+        {
+          "id": "REV-08",
+          "category": "data_experiments",
+          "severity": "major",
+          "location": "paper/main.tex Section 5.3, Table 2 and abstract; src/stage7_dv_code/dv_003/sequential_v1/option_001.py",
+          "issue": "The 9.5%–12.0% changepoint width reduction remains calculated on different sets of finite predictions. Section 5.3 now identifies the unequal denominators, 357 versus 379 and 347 versus 369, but explicitly says that no matched ratio was logged. The practical importance of separating vacuous and informative coverage is substantial: the reported JAM-ICP counts imply finite-query pooled coverage of (401-144)/357 = 0.7199 and (404-154)/347 = 0.7205, assuming vacuous predictions always cover, rather than the approximately 0.80 headline marginal coverage.",
+          "suggestion": "Use the jointly non-vacuous comparison already described by DV03 to compute paired widths on identical finite, non-empty queries for JAM-ICP and Global SD+ACI. Report intersection sizes, paired width ratios and differences, finite-query coverage for each method, and seed-level uncertainty. Retain the unconditional coverage and vacuous rates. Update the abstract and deployment recommendations according to the matched results.",
+          "raised_by": [
+            "OpenAI (GPT-6.3 Astra)"
+          ]
+        },
+        {
+          "id": "REV-09",
+          "category": "reproducibility",
+          "severity": "major",
+          "location": "jca-manifest.yaml ae.compare; results/logs/evaluation_reference.json; results/logs/full_rerun_report.json; run_evaluation.sh; README.md; paper/main.tex Sections 5.1 and 6",
+          "issue": "The new first-party rerun is valuable, but the independent verification remains limited to 6/175 conditions and 44 primary scalars. Its only JAM-ICP condition is E05 option 007. The supplied full_rerun_report.json explicitly says it ran on the machine and packages of the study before publication. Consequently, the manuscript's statement that all 175 conditions matched a fresh-copy rerun and 'passed every compared value in an independent post-publication journal rerun' needs unambiguous separation of the two scopes.",
+          "suggestion": "Provide a reproducible automated full-comparison workflow with per-condition deterministic pass/fail results and explicit source-tree or commit identification, suitable for independent execution in shards or outside the hosted time limit. Broaden the independent regression suite to include a matched E02 JAM-ICP, Global SD+ACI, no-ACI and linear comparison plus a global manifold calibration condition, using separate jobs if needed. Explicitly distinguish 352-file checksum validation, first-party 175-condition recomputation, and independent six-condition AE in both the manuscript and README.",
+          "raised_by": [
+            "OpenAI (GPT-6.3 Astra)"
+          ]
+        },
+        {
+          "id": "REV-10",
+          "category": "data_experiments",
+          "severity": "minor",
+          "location": "paper/main.tex Sections 5.1–5.4; src/stage7_dv_code/dv_005/sequential_v1/option_001.py::_eval_linear_density and audit_density_on_grid",
+          "issue": "The revised explanation of unmodified linear normalization is correct, but the requested masked-linear control and complete componentwise validity breakdown remain absent from the reported comparisons. The 0% joint validity statistic still includes an outside-support failure that can be removed without changing any in-support Fourier coefficients or conformal thresholds.",
+          "suggestion": "Add a diagnostic control that applies the same support indicator to the existing linear outputs without clipping. Report separate positivity, quadrature-mass and outside-support failure rates, distinguishing centers from sampled members and masked from unmasked evaluations. Retain the upstream unmasked comparator and clearly separate any post-clipping mass diagnostics.",
+          "raised_by": [
+            "OpenAI (GPT-6.3 Astra)"
+          ]
+        },
+        {
+          "id": "REV-11",
+          "category": "reproducibility",
+          "severity": "minor",
+          "location": "README.md; external_resources.json; fetch_external.sh; paper/main.tex Section 5.1",
+          "issue": "Section 5.1 now explicitly identifies the data-v1.0.3 to data-v1.0.4 to data-v1.0.5 history as unrecorded or unverified, but the supplied revision does not establish the reason for the transitions, current verified asset identity, or redistribution terms. The previous checklist identifies the expected mortality archive digest as 0e23ba8cc2daabd9aa40839b02e21917205f29ea45791c2b1a87bd42705b1458. The changed-file list contains no update to external_resources.json or fetch_external.sh.",
+          "suggestion": "Document the currently retrieved asset URL, acquisition date, verified digest, original UN source and redistribution terms. Record superseded URLs and verified digest history where available, explicitly labeling inaccessible historical versions as unverified. Include equivalent provenance and licensing information for the Zillow-derived substitute, or provide a documented reconstruction route that does not require redistributing restricted assets.",
+          "raised_by": [
+            "OpenAI (GPT-6.3 Astra)"
+          ]
+        },
+        {
+          "id": "REV-12",
+          "category": "paper",
+          "severity": "minor",
+          "location": "paper/main.tex Section 5.6, Table 5 and abstract",
+          "issue": "The statements that the metrics 'match statistically' and that weighted L2 'dominates the accuracy–latency Pareto frontier' are stronger than the presented evidence. No equivalence margin or paired equivalence analysis is reported. Table 5 also contains counterexamples to strict multi-objective dominance: at R=2 and k/d0=0.25, weighted L2 and W2 both have coverage 0.8024, but W2 has smaller width (2.156 versus 2.239) and higher worst-group coverage (0.7692 versus 0.7410), albeit at greater latency and vacuity.",
+          "suggestion": "Describe the observed marginal-coverage differences as small and weighted L2 as the fastest tested implementation, rather than claiming statistical equivalence or unconditional Pareto dominance. Alternatively, define the objectives, equivalence tolerances and vacuity constraints explicitly and report an appropriately paired analysis or actual nondominated configurations.",
+          "raised_by": [
+            "OpenAI (GPT-6.3 Astra)"
+          ]
+        },
+        {
+          "id": "REV-13",
+          "category": "code",
+          "severity": "minor",
+          "location": "src/stage5_generated_v3/dependent_variable_interfaces/dv_008.py; src/stage10_full_code/experiment_002/sequential_v1/interface.py::DV_UNITS; src/stage5_generated_v3/stage5_experiment_interfaces/integrated/experiment_001.py::HELD_SELECTIONS; results/logs/condition_001.json",
+          "issue": "Several artifact-level descriptions remain inconsistent with the executed or reported semantics. DV08 still calls its scalar 'cumulative absolute miscoverage regret' and the E02 runner assigns units 'cumulative_miscoverage_regret', whereas Section 5.1 and the regenerated figures correctly describe an absolute mean miscoverage gap. Separately, the integrated E01 NDR bandwidth grid is specified as (0.1, 0.15, 0.25, 0.5, 1.0, 2.0), while condition_001.json records best_bandwidth=0.2 and iv_001/sequential_v4/option_007.py includes 0.20 in DEFAULT_NDR_BANDWIDTH_GRID.",
+          "suggestion": "Update the authoritative experiment specifications and metric documentation to match the actual execution settings. Preserve legacy serialized identifiers when necessary, but provide explicit aliases and correct units. Reconcile the NDR bandwidth grid and add a validation that reported selected bandwidths belong to the declared search space.",
+          "raised_by": [
+            "OpenAI (GPT-6.3 Astra)"
+          ]
+        },
+        {
+          "id": "REV-14",
+          "category": "paper",
+          "severity": "minor",
+          "location": "paper/main.tex Sections 5.3 and 5.6; Figure 6b; src/stage8_constant_code/constant_004/sequential_v1/option_001.py::STREAM_TIMELINE_DEFAULTS",
+          "issue": "The meaning of recovery latency and the denominator for Figure 6b remain insufficiently precise. Section 5.3 reports recovery in 7.4–14.2 steps under a 20-step criterion, while the constant specification calls the primary criterion strictly post-changepoint. A completed 20-observation post-change window cannot be observed after fewer than 20 post-change observations unless latency is indexed by the window start or another convention. Figure 6b is labeled post-changepoint vacuous rate, whereas the surrounding Table 5 discussion uses full-stream vacuity.",
+          "suggestion": "Define recovery latency with an explicit indexing formula, including whether the reported time is the start or end of the qualifying window, the earliest observable recovery, censoring, and whether steps count retained or original observations. State Figure 6b's denominator and provide its underlying values separately from the full-stream rates; correct the figure or terminology if the same data were used.",
+          "raised_by": [
+            "OpenAI (GPT-6.3 Astra)"
+          ]
+        }
+      ],
+      "report_sha256": "8ad5d1f3a2f5136a4bac1d5ac27fa334fd17ded7e6955e8885cc2fa3a8f8c84f",
+      "verified": true,
+      "verified_at": "2027-01-02T19:38:48Z",
+      "verification_mode": "byok-reusable",
+      "verified_run_url": "https://github.com/creativitysurvey/jam-icp/actions/runs/53347146702",
+      "verified_run_id": 53347146702,
       "runner_type": "github-hosted"
     }
   ]
